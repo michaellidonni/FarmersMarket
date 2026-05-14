@@ -1,0 +1,33 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color: #F3ECD1;
+}
+#bannerimage {
+  background-size: contain;
+  background-image: url(farmersmarket1.png);
+  height: 600px;
+  background-color: #F3ECD1;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.instagram {
+  position: absolute;
+  width: 105px;
+  left: 175px;
+  top: 100px
+}
+.facebook {
+  position: absolute;
+  width: 85px;
+  right: 175px;
+  top: 100px
+}
+.row {
+  margin-top: 1%;
+}
+hr {
+  width: 10px;
+}
